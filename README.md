@@ -13,17 +13,18 @@ No third-party dependencies are required. Use Python 3.10+.
 
 ```bash
 python -m cli_output_json_schema_contract_miner samples/outputs.ndjson
-python -m unittest discover -s tests
+python -m cli_output_json_schema_contract_miner samples/outputs.ndjson --format markdown
+python -m unittest discover -s tests -v
 ```
 
 ## Example
 
 ```bash
-python -m cli_output_json_schema_contract_miner samples/outputs.ndjson
+python -m cli_output_json_schema_contract_miner samples/outputs.ndjson --format markdown
 ```
 
 ## Example Output
-Run the command above to generate a Markdown or JSON report from the included sample.
+Run the command above to generate either a JSON schema-style report or a Markdown contract table. The Markdown format is useful in READMEs, PR descriptions, and release notes because it lists each JSON path with type and required/optional status.
 
 ## Roadmap
 - Generate JSON Schema draft 2020-12
